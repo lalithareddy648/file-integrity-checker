@@ -41,3 +41,5 @@ Although this project is a basic implementation of file integrity monitoring, it
 
 Overall, this project demonstrates how cybersecurity concepts can be applied using Python programming. It highlights the importance of monitoring files and maintaining data integrity in computer systems. By implementing this File Integrity Checker, we gain practical experience in using hashing algorithms and developing simple security tools that help detect unauthorized file modifications.
 #OUTPUT
+
+<img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/b41638fd-b0a4-44d7-ab89-ea6e18ec657c" />
